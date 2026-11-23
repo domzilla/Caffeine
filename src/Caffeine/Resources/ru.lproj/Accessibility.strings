@@ -2,7 +2,7 @@
 "Activate: %@" = "Активировать: %@";
 
 /* Accessibility value announced when Caffeine is preventing sleep */
-"Active, sleep prevented" = "Активен, сон предотвращён";
+"Active, sleep prevented" = "Активен, сон предотвращен";
 
 /* Accessibility value announced when Caffeine is not preventing sleep */
-"Inactive, sleep allowed" = "Неактивен, сон разрешён";
+"Inactive, sleep allowed" = "Неактивен, сон разрешен";

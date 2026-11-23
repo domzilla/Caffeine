@@ -1,45 +1,80 @@
-/* Activation durations */
-"1 minute" = "1 minute";
-"5 minutes" = "5 minutes";
-"10 minutes" = "10 minutes";
-"15 minutes" = "15 minutes";
-"30 minutes" = "30 minutes";
+/* Activation duration option */
 "1 hour" = "1 hour";
+
+/* Activation duration option (debug builds only) */
+"1 minute" = "1 minute";
+
+/* Activation duration option */
+"10 minutes" = "10 minutes";
+
+/* Activation duration option */
+"15 minutes" = "15 minutes";
+
+/* Activation duration option */
 "2 hours" = "2 hours";
+
+/* Activation duration option */
+"30 minutes" = "30 minutes";
+
+/* Activation duration option */
 "5 hours" = "5 hours";
-"Indefinitely" = "Indefinitely";
 
-/* Status messages */
-"Caffeine is active" = "Caffeine is active";
-"%d minutes" = "%d minutes";
-"%d seconds" = "%d seconds";
+/* Activation duration option */
+"5 minutes" = "5 minutes";
 
-/* Menu items */
-"Check for Updates..." = "Check for Updates...";
-"Preferences..." = "Preferences...";
+/* Menu item that opens the About panel */
 "About Caffeine" = "About Caffeine";
-"Quit" = "Quit";
 
-/* Preferences instructions */
-"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep.";
-"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu.";
-
-/* Preferences labels */
-"Default duration:" = "Default duration:";
-"Activate when starting Caffeine" = "Activate when starting Caffeine";
-"Deactivate when device goes to sleep manually" = "Deactivate when device goes to sleep manually";
-"Show this message when starting Caffeine" = "Show this message when starting Caffeine";
-"Keep apps active" = "Keep apps active";
-"Prevents apps from becoming inactive and the screen saver from starting." = "Prevents apps from becoming inactive and the screen saver from starting.";
-"Close" = "Close";
-
-/* Menu additions */
+/* Menu item with a submenu of activation durations */
 "Activate for" = "Activate for";
-"Welcome to Caffeine" = "Welcome to Caffeine";
 
-/* About credits */
-"© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net";
+/* Checkbox in the settings window */
+"Activate when starting Caffeine" = "Activate when starting Caffeine";
 
-/* System messages */
+/* Status menu item shown while Caffeine is active without a time limit */
+"Caffeine is active" = "Caffeine is active";
+
+/* Introduction text in the settings window */
+"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep.";
+
+/* Reason for the sleep assertion, shown by the system, e.g. in pmset */
 "Caffeine prevents sleep" = "Caffeine prevents sleep";
 
+/* Menu item that checks for a new version of Caffeine */
+"Check for Updates…" = "Check for Updates…";
+
+/* Button that closes the settings window */
+"Close" = "Close";
+
+/* Checkbox in the settings window */
+"Deactivate when device goes to sleep manually" = "Deactivate when device goes to sleep manually";
+
+/* Label of the default duration picker in the settings window */
+"Default duration:" = "Default duration:";
+
+/* Activation duration option */
+"Indefinitely" = "Indefinitely";
+
+/* Checkbox in the settings window */
+"Keep apps active" = "Keep apps active";
+
+/* Description of the Keep apps active checkbox in the settings window */
+"Prevents apps from becoming inactive and the screen saver from starting." = "Prevents apps from becoming inactive and the screen saver from starting.";
+
+/* Menu item and button that quit Caffeine */
+"Quit" = "Quit";
+
+/* Hint in the settings window on how to open the Caffeine menu */
+"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu.";
+
+/* Menu item that opens the settings window */
+"Settings…" = "Settings…";
+
+/* Checkbox in the settings window that shows this window at every launch */
+"Show this window when starting Caffeine" = "Show this window when starting Caffeine";
+
+/* Title of the settings window */
+"Welcome to Caffeine" = "Welcome to Caffeine";
+
+/* Credits shown in the About panel */
+"© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net";

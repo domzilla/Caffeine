@@ -165,7 +165,10 @@ class CaffeineViewModel: ObservableObject {
         }
 
         // Active with no timer (indefinite)
-        return String(localized: "Caffeine is active")
+        return String(
+            localized: "Caffeine is active",
+            comment: "Status menu item shown while Caffeine is active without a time limit"
+        )
     }
 
     // MARK: - Private Methods

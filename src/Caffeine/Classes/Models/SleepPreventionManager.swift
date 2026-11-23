@@ -61,7 +61,10 @@ final class SleepPreventionManager {
 
         // Create new assertion
         var assertionID: IOPMAssertionID = 0
-        let reason = String(localized: "Caffeine prevents sleep") as CFString
+        let reason = String(
+            localized: "Caffeine prevents sleep",
+            comment: "Reason for the sleep assertion, shown by the system, e.g. in pmset"
+        ) as CFString
         let result = IOPMAssertionCreateWithDescription(
             kIOPMAssertPreventUserIdleDisplaySleep as CFString,
             reason,

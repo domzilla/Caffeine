@@ -1,44 +1,80 @@
-/* Activation durations */
-"1 minute" = "1 minuut";
-"5 minutes" = "5 minuten";
-"10 minutes" = "10 minuten";
-"15 minutes" = "15 minuten";
-"30 minutes" = "30 minuten";
+/* Activation duration option */
 "1 hour" = "1 uur";
+
+/* Activation duration option (debug builds only) */
+"1 minute" = "1 minuut";
+
+/* Activation duration option */
+"10 minutes" = "10 minuten";
+
+/* Activation duration option */
+"15 minutes" = "15 minuten";
+
+/* Activation duration option */
 "2 hours" = "2 uur";
+
+/* Activation duration option */
+"30 minutes" = "30 minuten";
+
+/* Activation duration option */
 "5 hours" = "5 uur";
+
+/* Activation duration option */
+"5 minutes" = "5 minuten";
+
+/* Menu item that opens the About panel */
+"About Caffeine" = "Over Caffeine";
+
+/* Menu item with a submenu of activation durations */
+"Activate for" = "Activeren voor";
+
+/* Checkbox in the settings window */
+"Activate when starting Caffeine" = "Caffeine bij starten inschakelen";
+
+/* Status menu item shown while Caffeine is active without a time limit */
+"Caffeine is active" = "Caffeine is actief";
+
+/* Introduction text in the settings window */
+"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine draait nu. Je vindt het pictogram aan de rechterkant van je menubalk. Klik om automatisch sluimeren uit te schakelen, klik nogmaals om het weer in te schakelen.";
+
+/* Reason for the sleep assertion, shown by the system, e.g. in pmset */
+"Caffeine prevents sleep" = "Caffeine voorkomt sluimerstand";
+
+/* Menu item that checks for a new version of Caffeine */
+"Check for Updates…" = "Controleer op updates…";
+
+/* Button that closes the settings window */
+"Close" = "Sluit";
+
+/* Checkbox in the settings window */
+"Deactivate when device goes to sleep manually" = "Uitschakelen wanneer het apparaat handmatig in sluimerstand gaat";
+
+/* Label of the default duration picker in the settings window */
+"Default duration:" = "Standaardduur:";
+
+/* Activation duration option */
 "Indefinitely" = "Onbepaalde tijd";
 
-/* Status messages */
-"Caffeine is active" = "Caffeine is actief";
-"%d minutes" = "%d minuten";
-"%d seconds" = "%d seconden";
+/* Checkbox in the settings window */
+"Keep apps active" = "Apps actief houden";
 
-/* Menu items */
-"Check for Updates..." = "Op updates controleren...";
-"Preferences..." = "Voorkeuren...";
-"About Caffeine" = "Over Caffeine";
+/* Description of the Keep apps active checkbox in the settings window */
+"Prevents apps from becoming inactive and the screen saver from starting." = "Voorkomt dat apps inactief worden en dat de schermbeveiliging start.";
+
+/* Menu item and button that quit Caffeine */
 "Quit" = "Stop";
 
-/* Preferences instructions */
-"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine draait nu. Je vindt het pictogram aan de rechterkant van je menubalk. Klik om automatisch sluimeren uit te schakelen, klik nogmaals om het weer in te schakelen.";
+/* Hint in the settings window on how to open the Caffeine menu */
 "Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Klik met de rechtermuisknop (of met ⌃-klik) op het menubalkpictogram om het Caffeine-menu te openen.";
 
-/* Preferences labels */
-"Default duration:" = "Standaardduur:";
-"Activate when starting Caffeine" = "Caffeine bij starten inschakelen";
-"Deactivate when device goes to sleep manually" = "Uitschakelen wanneer het apparaat handmatig in sluimerstand gaat";
-"Show this message when starting Caffeine" = "Dit bericht tonen bij het starten van Caffeine";
-"Keep apps active" = "Apps actief houden";
-"Prevents apps from becoming inactive and the screen saver from starting." = "Voorkomt dat apps inactief worden en dat de schermbeveiliging start.";
-"Close" = "Sluiten";
+/* Menu item that opens the settings window */
+"Settings…" = "Instellingen…";
 
-/* Menu additions */
-"Activate for" = "Activeren voor";
+/* Checkbox in the settings window that shows this window at every launch */
+"Show this window when starting Caffeine" = "Dit venster tonen bij het starten van Caffeine";
+
+/* Title of the settings window */
 "Welcome to Caffeine" = "Welkom bij Caffeine";
 
-/* About credits */
+/* Credits shown in the About panel */
 "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nBroncode:\nhttps://github.caffeine-app.net";
-
-/* System messages */
-"Caffeine prevents sleep" = "Caffeine voorkomt sluimerstand";

@@ -2,7 +2,7 @@
 "Activate: %@" = "Увімкнути: %@";
 
 /* Accessibility value announced when Caffeine is preventing sleep */
-"Active, sleep prevented" = "Увімкнено, сон заблоковано";
+"Active, sleep prevented" = "Увімкнено, режим сну заблоковано";
 
 /* Accessibility value announced when Caffeine is not preventing sleep */
-"Inactive, sleep allowed" = "Вимкнено, сон дозволено";
+"Inactive, sleep allowed" = "Вимкнено, режим сну дозволено";

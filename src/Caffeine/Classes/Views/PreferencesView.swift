@@ -30,15 +30,19 @@ struct PreferencesView: View {
                 // Description text
                 VStack(alignment: .leading, spacing: 16) {
                     Text(
-                        "Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep."
+                        "Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep.",
+                        comment: "Introduction text in the settings window"
                     )
                     .font(.system(size: 13))
                     .fixedSize(horizontal: false, vertical: true)
 
-                    Text("Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu.")
-                        .font(.system(size: 13, weight: .bold))
-                        .foregroundColor(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Text(
+                        "Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu.",
+                        comment: "Hint in the settings window on how to open the Caffeine menu"
+                    )
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundColor(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                 }
             }
             .padding(.top, 20)
@@ -46,18 +50,18 @@ struct PreferencesView: View {
 
             // Default duration
             HStack(spacing: 8) {
-                Text("Default duration:")
+                Text("Default duration:", comment: "Label of the default duration picker in the settings window")
                     .font(.system(size: 13))
 
                 Picker("", selection: self.$defaultDuration) {
-                    Text("5 minutes").tag(5)
-                    Text("10 minutes").tag(10)
-                    Text("15 minutes").tag(15)
-                    Text("30 minutes").tag(30)
-                    Text("1 hour").tag(60)
-                    Text("2 hours").tag(120)
-                    Text("5 hours").tag(300)
-                    Text("Indefinitely").tag(0)
+                    Text("5 minutes", comment: "Activation duration option").tag(5)
+                    Text("10 minutes", comment: "Activation duration option").tag(10)
+                    Text("15 minutes", comment: "Activation duration option").tag(15)
+                    Text("30 minutes", comment: "Activation duration option").tag(30)
+                    Text("1 hour", comment: "Activation duration option").tag(60)
+                    Text("2 hours", comment: "Activation duration option").tag(120)
+                    Text("5 hours", comment: "Activation duration option").tag(300)
+                    Text("Indefinitely", comment: "Activation duration option").tag(0)
                 }
                 .pickerStyle(.menu)
                 .frame(width: 180)
@@ -69,18 +73,27 @@ struct PreferencesView: View {
 
             // Checkboxes
             VStack(alignment: .leading, spacing: 8) {
-                Toggle("Activate when starting Caffeine", isOn: self.$activateAtLaunch)
-                    .font(.system(size: 13))
-                    .accessibilityIdentifier("PreferencesView.activateAtLaunchToggle")
+                Toggle(isOn: self.$activateAtLaunch) {
+                    Text("Activate when starting Caffeine", comment: "Checkbox in the settings window")
+                }
+                .font(.system(size: 13))
+                .accessibilityIdentifier("PreferencesView.activateAtLaunchToggle")
 
-                Toggle("Deactivate when device goes to sleep manually", isOn: self.$deactivateOnManualSleep)
-                    .font(.system(size: 13))
-                    .accessibilityIdentifier("PreferencesView.deactivateOnManualSleepToggle")
+                Toggle(isOn: self.$deactivateOnManualSleep) {
+                    Text("Deactivate when device goes to sleep manually", comment: "Checkbox in the settings window")
+                }
+                .font(.system(size: 13))
+                .accessibilityIdentifier("PreferencesView.deactivateOnManualSleepToggle")
 
-                Toggle("Show this message when starting Caffeine", isOn: Binding(
+                Toggle(isOn: Binding(
                     get: { !self.suppressLaunchMessage },
                     set: { self.suppressLaunchMessage = !$0 }
-                ))
+                )) {
+                    Text(
+                        "Show this window when starting Caffeine",
+                        comment: "Checkbox in the settings window that shows this window at every launch"
+                    )
+                }
                 .font(.system(size: 13))
                 .accessibilityIdentifier("PreferencesView.showLaunchMessageToggle")
 
@@ -88,20 +101,25 @@ struct PreferencesView: View {
                     .padding(.vertical, 4)
                     .accessibilityHidden(true)
 
-                Toggle("Keep apps active", isOn: Binding(
+                Toggle(isOn: Binding(
                     get: { self.keepAppsActive },
                     set: { newValue in
                         self.keepAppsActive = newValue
                         self.viewModel.updateActivitySimulation(enabled: newValue)
                     }
-                ))
+                )) {
+                    Text("Keep apps active", comment: "Checkbox in the settings window")
+                }
                 .font(.system(size: 13))
                 .accessibilityIdentifier("PreferencesView.keepAppsActiveToggle")
 
-                Text("Prevents apps from becoming inactive and the screen saver from starting.")
-                    .font(.system(size: 11))
-                    .foregroundColor(.secondary)
-                    .padding(.leading, 20)
+                Text(
+                    "Prevents apps from becoming inactive and the screen saver from starting.",
+                    comment: "Description of the Keep apps active checkbox in the settings window"
+                )
+                .font(.system(size: 11))
+                .foregroundColor(.secondary)
+                .padding(.leading, 20)
             }
 
             Spacer()
@@ -109,7 +127,7 @@ struct PreferencesView: View {
 
             // Footer buttons
             HStack {
-                Button(String(localized: "Quit")) {
+                Button(String(localized: "Quit", comment: "Menu item and button that quit Caffeine")) {
                     NSApp.terminate(nil)
                 }
                 .controlSize(.large)
@@ -117,7 +135,7 @@ struct PreferencesView: View {
 
                 Spacer()
 
-                Button(String(localized: "Close")) {
+                Button(String(localized: "Close", comment: "Button that closes the settings window")) {
                     NSApp.keyWindow?.close()
                 }
                 .buttonStyle(.borderedProminent)

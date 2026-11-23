@@ -1,45 +1,80 @@
-/* Activation durations */
-"1 minute" = "1分";
-"5 minutes" = "5分";
-"10 minutes" = "10分";
-"15 minutes" = "15分";
-"30 minutes" = "30分";
+/* Activation duration option */
 "1 hour" = "1時間";
+
+/* Activation duration option (debug builds only) */
+"1 minute" = "1分";
+
+/* Activation duration option */
+"10 minutes" = "10分";
+
+/* Activation duration option */
+"15 minutes" = "15分";
+
+/* Activation duration option */
 "2 hours" = "2時間";
+
+/* Activation duration option */
+"30 minutes" = "30分";
+
+/* Activation duration option */
 "5 hours" = "5時間";
-"Indefinitely" = "無期限";
 
-/* Status messages */
-"Caffeine is active" = "Caffeineはアクティブです";
-"%d minutes" = "%d分";
-"%d seconds" = "%d秒";
+/* Activation duration option */
+"5 minutes" = "5分";
 
-/* Menu items */
-"Check for Updates..." = "アップデートを確認...";
-"Preferences..." = "環境設定...";
+/* Menu item that opens the About panel */
 "About Caffeine" = "Caffeineについて";
-"Quit" = "終了";
 
-/* Preferences instructions */
-"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine が起動しました。メニューバー右側のアイコンをクリックすると自動スリープが無効になり、もう一度クリックすると再び有効になります。";
-"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "メニューバーのアイコンを右クリック（または ⌃ キーを押しながらクリック）すると Caffeine メニューが表示されます。";
+/* Menu item with a submenu of activation durations */
+"Activate for" = "有効にする時間";
 
-/* Preferences labels */
-"Default duration:" = "デフォルトの時間:";
-"Activate when starting Caffeine" = "Caffeine 起動時に有効化";
-"Deactivate when device goes to sleep manually" = "手動でスリープしたときに無効化";
-"Show this message when starting Caffeine" = "Caffeine 起動時にこのメッセージを表示";
-"Keep apps active" = "アプリをアクティブに保つ";
-"Prevents apps from becoming inactive and the screen saver from starting." = "アプリが非アクティブになるのを防ぎ、スクリーンセーバーの起動を防止します。";
+/* Checkbox in the settings window */
+"Activate when starting Caffeine" = "Caffeine起動時に有効化";
+
+/* Status menu item shown while Caffeine is active without a time limit */
+"Caffeine is active" = "Caffeineはアクティブです";
+
+/* Introduction text in the settings window */
+"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeineが起動しました。メニューバー右側のアイコンをクリックすると自動スリープが無効になり、もう一度クリックすると再び有効になります。";
+
+/* Reason for the sleep assertion, shown by the system, e.g. in pmset */
+"Caffeine prevents sleep" = "Caffeineがスリープを防ぎます";
+
+/* Menu item that checks for a new version of Caffeine */
+"Check for Updates…" = "アップデートを確認…";
+
+/* Button that closes the settings window */
 "Close" = "閉じる";
 
-/* Menu additions */
-"Activate for" = "有効にする時間";
-"Welcome to Caffeine" = "Caffeine へようこそ";
+/* Checkbox in the settings window */
+"Deactivate when device goes to sleep manually" = "手動でスリープしたときに無効化";
 
-/* About credits */
+/* Label of the default duration picker in the settings window */
+"Default duration:" = "デフォルトの時間:";
+
+/* Activation duration option */
+"Indefinitely" = "無期限";
+
+/* Checkbox in the settings window */
+"Keep apps active" = "アプリをアクティブに保つ";
+
+/* Description of the Keep apps active checkbox in the settings window */
+"Prevents apps from becoming inactive and the screen saver from starting." = "アプリが非アクティブになるのを防ぎ、スクリーンセーバーの起動を防止します。";
+
+/* Menu item and button that quit Caffeine */
+"Quit" = "終了";
+
+/* Hint in the settings window on how to open the Caffeine menu */
+"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "メニューバーのアイコンを右クリック（または⌃キーを押しながらクリック）するとCaffeineメニューが表示されます。";
+
+/* Menu item that opens the settings window */
+"Settings…" = "設定…";
+
+/* Checkbox in the settings window that shows this window at every launch */
+"Show this window when starting Caffeine" = "Caffeine起動時にこのウィンドウを表示";
+
+/* Title of the settings window */
+"Welcome to Caffeine" = "Caffeineへようこそ";
+
+/* Credits shown in the About panel */
 "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nソースコード:\nhttps://github.caffeine-app.net";
-
-/* System messages */
-"Caffeine prevents sleep" = "Caffeine がスリープを防ぎます";
-

@@ -1,44 +1,80 @@
-/* Activation durations */
-"1 minute" = "1 minuto";
-"5 minutes" = "5 minutos";
-"10 minutes" = "10 minutos";
-"15 minutes" = "15 minutos";
-"30 minutes" = "30 minutos";
+/* Activation duration option */
 "1 hour" = "1 hora";
+
+/* Activation duration option (debug builds only) */
+"1 minute" = "1 minuto";
+
+/* Activation duration option */
+"10 minutes" = "10 minutos";
+
+/* Activation duration option */
+"15 minutes" = "15 minutos";
+
+/* Activation duration option */
 "2 hours" = "2 horas";
+
+/* Activation duration option */
+"30 minutes" = "30 minutos";
+
+/* Activation duration option */
 "5 hours" = "5 horas";
-"Indefinitely" = "Indefinidamente";
 
-/* Status messages */
-"Caffeine is active" = "Caffeine está ativo";
-"%d minutes" = "%d minutos";
-"%d seconds" = "%d segundos";
+/* Activation duration option */
+"5 minutes" = "5 minutos";
 
-/* Menu items */
-"Check for Updates..." = "Procurar atualizações...";
-"Preferences..." = "Preferências...";
+/* Menu item that opens the About panel */
 "About Caffeine" = "Sobre o Caffeine";
-"Quit" = "Encerrar";
 
-/* Preferences instructions */
-"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "O Caffeine já está em execução. Você pode encontrar o ícone no lado direito da barra de menus. Clique para desativar o repouso automático e clique novamente para ativá-lo.";
-"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Clique com o botão direito (ou pressione ⌃ e clique) no ícone da barra de menus para abrir o menu do Caffeine.";
+/* Menu item with a submenu of activation durations */
+"Activate for" = "Ativar por";
 
-/* Preferences labels */
-"Default duration:" = "Duração padrão:";
+/* Checkbox in the settings window */
 "Activate when starting Caffeine" = "Ativar ao iniciar o Caffeine";
-"Deactivate when device goes to sleep manually" = "Desativar quando o dispositivo entrar em repouso manualmente";
-"Show this message when starting Caffeine" = "Mostrar esta mensagem ao iniciar o Caffeine";
-"Keep apps active" = "Manter apps ativos";
-"Prevents apps from becoming inactive and the screen saver from starting." = "Impede que os apps fiquem inativos e que a proteção de tela seja iniciada.";
+
+/* Status menu item shown while Caffeine is active without a time limit */
+"Caffeine is active" = "Caffeine está ativo";
+
+/* Introduction text in the settings window */
+"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "O Caffeine já está em execução. Você pode encontrar o ícone no lado direito da barra de menus. Clique para desativar o repouso automático e clique novamente para ativá-lo.";
+
+/* Reason for the sleep assertion, shown by the system, e.g. in pmset */
+"Caffeine prevents sleep" = "O Caffeine impede o repouso";
+
+/* Menu item that checks for a new version of Caffeine */
+"Check for Updates…" = "Verificar atualizações…";
+
+/* Button that closes the settings window */
 "Close" = "Fechar";
 
-/* Menu additions */
-"Activate for" = "Ativar por";
+/* Checkbox in the settings window */
+"Deactivate when device goes to sleep manually" = "Desativar quando o dispositivo entrar em repouso manualmente";
+
+/* Label of the default duration picker in the settings window */
+"Default duration:" = "Duração padrão:";
+
+/* Activation duration option */
+"Indefinitely" = "Indefinidamente";
+
+/* Checkbox in the settings window */
+"Keep apps active" = "Manter apps ativos";
+
+/* Description of the Keep apps active checkbox in the settings window */
+"Prevents apps from becoming inactive and the screen saver from starting." = "Impede que os apps fiquem inativos e que a proteção de tela seja iniciada.";
+
+/* Menu item and button that quit Caffeine */
+"Quit" = "Encerrar";
+
+/* Hint in the settings window on how to open the Caffeine menu */
+"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Clique com o botão direito (ou pressione ⌃ e clique) no ícone da barra de menus para abrir o menu do Caffeine.";
+
+/* Menu item that opens the settings window */
+"Settings…" = "Ajustes…";
+
+/* Checkbox in the settings window that shows this window at every launch */
+"Show this window when starting Caffeine" = "Mostrar esta janela ao iniciar o Caffeine";
+
+/* Title of the settings window */
 "Welcome to Caffeine" = "Bem-vindo ao Caffeine";
 
-/* About credits */
+/* Credits shown in the About panel */
 "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nCódigo-fonte:\nhttps://github.caffeine-app.net";
-
-/* System messages */
-"Caffeine prevents sleep" = "O Caffeine impede o repouso";

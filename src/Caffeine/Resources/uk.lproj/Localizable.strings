@@ -1,45 +1,80 @@
-/* Activation durations */
-"1 minute" = "1 хвилина";
-"5 minutes" = "5 хвилин";
-"10 minutes" = "10 хвилин";
-"15 minutes" = "15 хвилин";
-"30 minutes" = "30 хвилин";
+/* Activation duration option */
 "1 hour" = "1 година";
+
+/* Activation duration option (debug builds only) */
+"1 minute" = "1 хвилина";
+
+/* Activation duration option */
+"10 minutes" = "10 хвилин";
+
+/* Activation duration option */
+"15 minutes" = "15 хвилин";
+
+/* Activation duration option */
 "2 hours" = "2 години";
+
+/* Activation duration option */
+"30 minutes" = "30 хвилин";
+
+/* Activation duration option */
 "5 hours" = "5 годин";
-"Indefinitely" = "Назавжди";
 
-/* Status messages */
-"Caffeine is active" = "Caffeine увімкнено";
-"%d minutes" = "%d хвилин";
-"%d seconds" = "%d секунд";
+/* Activation duration option */
+"5 minutes" = "5 хвилин";
 
-/* Menu items */
-"Check for Updates..." = "Перевірити оновлення...";
-"Preferences..." = "Налаштування...";
+/* Menu item that opens the About panel */
 "About Caffeine" = "Про Caffeine";
-"Quit" = "Завершити";
 
-/* Preferences instructions */
-"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine працює. Іконка знаходиться праворуч у смузі меню. Натисніть, щоб вимкнути автоматичний сон; натисніть знову, щоб увімкнути.";
-"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Клацніть правою кнопкою миші (або ⌃+клік) по іконці у смузі меню, щоб відкрити меню Caffeine.";
-
-/* Preferences labels */
-"Default duration:" = "Типова тривалість:";
-"Activate when starting Caffeine" = "Увімкнути при запуску Caffeine";
-"Deactivate when device goes to sleep manually" = "Вимикати, коли пристрій переходить у сон вручну";
-"Show this message when starting Caffeine" = "Показувати це повідомлення при запуску Caffeine";
-"Keep apps active" = "Тримати застосунки активними";
-"Prevents apps from becoming inactive and the screen saver from starting." = "Не дає застосункам переходити в неактивний режим і запобігає запуску заставки.";
-"Close" = "Закрити";
-
-/* Menu additions */
+/* Menu item with a submenu of activation durations */
 "Activate for" = "Увімкнути на";
-"Welcome to Caffeine" = "Вітаємо в Caffeine";
 
-/* About credits */
-"© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nВихідний код:\nhttps://github.caffeine-app.net";
+/* Checkbox in the settings window */
+"Activate when starting Caffeine" = "Вмикати під час запуску Caffeine";
 
-/* System messages */
+/* Status menu item shown while Caffeine is active without a time limit */
+"Caffeine is active" = "Caffeine увімкнено";
+
+/* Introduction text in the settings window */
+"Caffeine is now running. You can find its icon in the right side of your menu bar. Click it to disable automatic sleep, click it again to enable automatic sleep." = "Caffeine працює. Його іконка — праворуч на смузі меню. Клацни її, щоб вимкнути автоматичний перехід у режим сну, і клацни ще раз, щоб знову його ввімкнути.";
+
+/* Reason for the sleep assertion, shown by the system, e.g. in pmset */
 "Caffeine prevents sleep" = "Caffeine запобігає переходу в режим сну";
 
+/* Menu item that checks for a new version of Caffeine */
+"Check for Updates…" = "Перевірити оновлення…";
+
+/* Button that closes the settings window */
+"Close" = "Закрити";
+
+/* Checkbox in the settings window */
+"Deactivate when device goes to sleep manually" = "Вимикати, коли пристрій вручну переводять у режим сну";
+
+/* Label of the default duration picker in the settings window */
+"Default duration:" = "Типова тривалість:";
+
+/* Activation duration option */
+"Indefinitely" = "Безстроково";
+
+/* Checkbox in the settings window */
+"Keep apps active" = "Тримати програми активними";
+
+/* Description of the Keep apps active checkbox in the settings window */
+"Prevents apps from becoming inactive and the screen saver from starting." = "Не дає програмам переходити в неактивний режим і запобігає запуску екранної заставки.";
+
+/* Menu item and button that quit Caffeine */
+"Quit" = "Завершити";
+
+/* Hint in the settings window on how to open the Caffeine menu */
+"Right-click (or ⌃-click) the menu bar icon to show the Caffeine menu." = "Клацни іконку на смузі меню правою кнопкою миші (або з натиснутою клавішею ⌃), щоб відкрити меню Caffeine.";
+
+/* Menu item that opens the settings window */
+"Settings…" = "Параметри…";
+
+/* Checkbox in the settings window that shows this window at every launch */
+"Show this window when starting Caffeine" = "Показувати це вікно під час запуску Caffeine";
+
+/* Title of the settings window */
+"Welcome to Caffeine" = "Вітаємо в Caffeine";
+
+/* Credits shown in the About panel */
+"© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net" = "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nВихідний код:\nhttps://github.caffeine-app.net";

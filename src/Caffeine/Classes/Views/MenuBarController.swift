@@ -118,7 +118,7 @@ class MenuBarController: NSObject {
 
         // Duration options in submenu
         let activateForItem = NSMenuItem(
-            title: String(localized: "Activate for"),
+            title: String(localized: "Activate for", comment: "Menu item with a submenu of activation durations"),
             action: nil,
             keyEquivalent: ""
         )
@@ -126,18 +126,21 @@ class MenuBarController: NSObject {
         let submenu = NSMenu()
 
         var durations: [(String, Int)] = [
-            (String(localized: "Indefinitely"), 0),
-            (String(localized: "5 minutes"), 5),
-            (String(localized: "10 minutes"), 10),
-            (String(localized: "15 minutes"), 15),
-            (String(localized: "30 minutes"), 30),
-            (String(localized: "1 hour"), 60),
-            (String(localized: "2 hours"), 120),
-            (String(localized: "5 hours"), 300),
+            (String(localized: "Indefinitely", comment: "Activation duration option"), 0),
+            (String(localized: "5 minutes", comment: "Activation duration option"), 5),
+            (String(localized: "10 minutes", comment: "Activation duration option"), 10),
+            (String(localized: "15 minutes", comment: "Activation duration option"), 15),
+            (String(localized: "30 minutes", comment: "Activation duration option"), 30),
+            (String(localized: "1 hour", comment: "Activation duration option"), 60),
+            (String(localized: "2 hours", comment: "Activation duration option"), 120),
+            (String(localized: "5 hours", comment: "Activation duration option"), 300),
         ]
 
         #if DEBUG
-        durations.insert((String(localized: "1 minute"), 1), at: 1)
+        durations.insert(
+            (String(localized: "1 minute", comment: "Activation duration option (debug builds only)"), 1),
+            at: 1
+        )
         #endif
 
         for (title, minutes) in durations {
@@ -167,7 +170,7 @@ class MenuBarController: NSObject {
 
         // Preferences
         let prefsItem = NSMenuItem(
-            title: String(localized: "Preferences..."),
+            title: String(localized: "Settings…", comment: "Menu item that opens the settings window"),
             action: #selector(showPreferences(_:)),
             keyEquivalent: ","
         )
@@ -177,7 +180,7 @@ class MenuBarController: NSObject {
 
         // About
         let aboutItem = NSMenuItem(
-            title: String(localized: "About Caffeine"),
+            title: String(localized: "About Caffeine", comment: "Menu item that opens the About panel"),
             action: #selector(showAbout(_:)),
             keyEquivalent: ""
         )
@@ -187,7 +190,10 @@ class MenuBarController: NSObject {
 
         // Update
         let updatesItem = NSMenuItem(
-            title: String(localized: "Check for Updates..."),
+            title: String(
+                localized: "Check for Updates…",
+                comment: "Menu item that checks for a new version of Caffeine"
+            ),
             action: #selector(checkForUpdates(_:)),
             keyEquivalent: ""
         )
@@ -199,7 +205,7 @@ class MenuBarController: NSObject {
 
         // Quit
         let quitItem = NSMenuItem(
-            title: String(localized: "Quit"),
+            title: String(localized: "Quit", comment: "Menu item and button that quit Caffeine"),
             action: #selector(quit(_:)),
             keyEquivalent: "q"
         )
@@ -237,7 +243,7 @@ class MenuBarController: NSObject {
             let hostingController = NSHostingController(rootView: contentView)
 
             let window = NSWindow(contentViewController: hostingController)
-            window.title = String(localized: "Welcome to Caffeine")
+            window.title = String(localized: "Welcome to Caffeine", comment: "Title of the settings window")
             window.styleMask = [.titled, .closable]
             window.setContentSize(NSSize(width: 640, height: 420))
             window.center()
@@ -254,7 +260,8 @@ class MenuBarController: NSObject {
 
         let credits =
             String(
-                localized: "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net"
+                localized: "© 2006 Tomas Franzén\n© 2018 Michael Jones\n© 2022 Dominic Rodemer\n\nSource code:\nhttps://github.caffeine-app.net",
+                comment: "Credits shown in the About panel"
             )
 
         NSApp.orderFrontStandardAboutPanel(options: [
