@@ -1,0 +1,6 @@
+# Repos that sync-project can't detect by itself, one path per line.
+# Paths can be relative to this file, absolute or start with ~/
+
+# Release
+~/Sites/Online/caffeine-app.net
+~/GIT/Projects/Misc/scripts
